@@ -243,6 +243,7 @@ do_compile () {
                   expandvars==1.1.2 \
                   cython==3.3.1 \
                   setuptools_rust==1.12.1 \
+                  maturin==1.16.0 \
                   typing-extensions==4.16.0 \
                   poetry-core==2.5.0 \
                   pdm-backend==2.5.0\
