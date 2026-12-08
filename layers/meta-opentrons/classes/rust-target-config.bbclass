@@ -435,7 +435,9 @@ do_rust_gen_targets[dirs] += "${RUST_TARGETS_DIR}"
 # Some CC crate compiler flags are still required.
 # We apply them conditionally in rust wrappers.
 
+# nooelint: oelint.vars.inappclassoverride
 CRATE_CC_FLAGS:class-native = ""
+# nooelint: oelint.vars.inappclassoverride
 CRATE_CC_FLAGS:class-nativesdk = ""
 CRATE_CC_FLAGS:class-target = " -ffunction-sections -fdata-sections -fPIC"
 
