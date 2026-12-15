@@ -17,6 +17,7 @@
       "llvm_features_from_tune",
       "llvm_features",
       "llvm_cpu",
+      "LLVM_DIR",
       "rust_gen_target",
       "CRATE_CC_FLAGS",
       "rustlib_src",
